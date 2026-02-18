@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Política de Privacidade — Naruma Catering</title>
+  <meta name="description" content="Naruma Catering — experiências gastronómicas com requinte, higiene e profissionalismo."/>
+  <link rel="icon" href="assets/naruma-logo.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        naruma: {
+          bg: "#07070A",
+          card: "#0D0D12",
+          gold: "#C9A24B",
+          gold2: "#F5D98A",
+          ink: "#0B0B0E",
+          muted: "#9CA3AF"
+        }
+      }
+    }
+  }
+}
+</script>
+
+  
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  
+<style>
+  :root{
+    --bg:#07070A;
+    --card:#0D0D12;
+    --gold:#C9A24B;
+    --gold2:#F5D98A;
+    --muted:#9CA3AF;
+  }
+  body{font-family:"Plus Jakarta Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;}
+  .font-serif{font-family:"Playfair Display", ui-serif, Georgia, serif;}
+  .grain{
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(255,255,255,.045) 1px, transparent 0);
+    background-size: 18px 18px;
+  }
+  .shine{
+    position:relative;
+    overflow:hidden;
+  }
+  .shine:after{
+    content:"";
+    position:absolute;
+    top:-120%;
+    left:-60%;
+    width:70%;
+    height:340%;
+    transform:rotate(20deg);
+    background:linear-gradient(90deg, transparent, rgba(245,217,138,.22), transparent);
+    animation:shine 6.5s ease-in-out infinite;
+  }
+  @keyframes shine{
+    0%,35%{transform:translateX(-120%) rotate(20deg); opacity:0}
+    45%{opacity:1}
+    75%{transform:translateX(240%) rotate(20deg); opacity:0}
+    100%{opacity:0}
+  }
+  .floaty{animation:floaty 7s ease-in-out infinite;}
+  @keyframes floaty{
+    0%,100%{transform:translateY(0)}
+    50%{transform:translateY(-10px)}
+  }
+  .reveal{opacity:0; transform:translateY(14px); animation:reveal .9s ease forwards;}
+  .reveal.d2{animation-delay:.12s}
+  .reveal.d3{animation-delay:.24s}
+  .reveal.d4{animation-delay:.36s}
+  @keyframes reveal{
+    to{opacity:1; transform:translateY(0)}
+  }
+  .ring-gold{
+    box-shadow: 0 0 0 1px rgba(201,162,75,.35), 0 18px 60px rgba(0,0,0,.55);
+  }
+  .navlink{
+    position:relative;
+  }
+  .navlink:after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    height:2px;
+    width:0;
+    background:linear-gradient(90deg, var(--gold), var(--gold2));
+    transition:width .25s ease;
+    border-radius:99px;
+  }
+  .navlink:hover:after{width:100%;}
+  .btn-gold{
+    background:linear-gradient(90deg, var(--gold), var(--gold2));
+    color:#0B0B0E;
+  }
+  .btn-gold:hover{filter:saturate(1.05) brightness(1.02)}
+  .chip{
+    background:rgba(201,162,75,.10);
+    border:1px solid rgba(201,162,75,.25);
+  }
+  /* smooth scroll for anchors */
+  html{scroll-behavior:smooth}
+</style>
+
+</head>
+<body class="bg-naruma-bg text-white">
+
+<header class="sticky top-0 z-50 backdrop-blur bg-naruma-bg/70 border-b border-white/5">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex h-18 items-center justify-between py-4">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/naruma-logo.svg" alt="Naruma Catering" class="h-10 w-auto">
+        <div class="hidden sm:block leading-tight">
+          <div class="text-white font-semibold tracking-wide">NARUMA</div>
+          <div class="text-white/60 text-xs tracking-[0.35em] -mt-0.5">CATERING</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6">
+        <a class="text-sm font-medium text-white/85 hover:text-white navlink" href="index.html">Início</a>
+        <a class="text-sm font-medium text-white/85 hover:text-white navlink" href="sobre.html">Sobre</a>
+        <a class="text-sm font-medium text-white/85 hover:text-white navlink" href="servicos.html">Serviços</a>
+        <a class="text-sm font-medium text-white/85 hover:text-white navlink" href="galeria.html">Galeria</a>
+        <a class="text-sm font-medium text-white/85 hover:text-white navlink" href="contactos.html">Contactos</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="orcamento.html" class="hidden sm:inline-flex px-4 py-2 rounded-xl btn-gold text-sm font-semibold shadow-lg shadow-black/30 shine">
+          Pedir orçamento
+        </a>
+        <button id="menuBtn" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10" aria-label="Abrir menu">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- mobile -->
+  <div id="mobileMenu" class="md:hidden hidden border-t border-white/5 bg-naruma-bg/95">
+    <div class="mx-auto max-w-7xl px-4 py-4 flex flex-col gap-3">
+      <a class="text-white/85 hover:text-white" href="index.html">Início</a>
+      <a class="text-white/85 hover:text-white" href="sobre.html">Sobre</a>
+      <a class="text-white/85 hover:text-white" href="servicos.html">Serviços</a>
+      <a class="text-white/85 hover:text-white" href="galeria.html">Galeria</a>
+      <a class="text-white/85 hover:text-white" href="contactos.html">Contactos</a>
+      <a class="inline-flex px-4 py-2 rounded-xl btn-gold text-sm font-semibold justify-center" href="orcamento.html">Pedir orçamento</a>
+    </div>
+  </div>
+</header>
+<script>
+  const btn = document.getElementById("menuBtn");
+  const menu = document.getElementById("mobileMenu");
+  if(btn && menu){
+    btn.addEventListener("click", () => menu.classList.toggle("hidden"));
+  }
+</script>
+
+
+<main class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-16">
+  <h1 class="text-4xl font-serif">Política de Privacidade</h1>
+  <p class="mt-6 text-white/70 leading-relaxed">
+    Este site pode recolher dados fornecidos voluntariamente (ex.: formulários de contacto/orçamento) apenas para fins de comunicação
+    e elaboração de propostas. Não vendemos nem partilhamos dados pessoais com terceiros, exceto quando necessário para executar o serviço.
+  </p>
+  <p class="mt-4 text-white/70 leading-relaxed">
+    Para atualizar ou remover os seus dados, contacte-nos pelos meios disponíveis na página de Contactos.
+  </p>
+</main>
+
+
+<footer class="border-t border-white/5 bg-naruma-bg">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid gap-10 md:grid-cols-4">
+      <div>
+        <img src="assets/naruma-logo.svg" alt="Naruma Catering" class="h-12 w-auto">
+        <p class="mt-4 text-sm text-white/60 max-w-sm">
+          Catering premium em Angola, com foco em requinte, higiene e experiência completa — do primeiro contacto ao último detalhe do evento.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold">Páginas</h4>
+        <ul class="mt-4 space-y-2 text-sm text-white/70">
+          <li><a class="hover:text-white" href="index.html">Início</a></li>
+          <li><a class="hover:text-white" href="sobre.html">Sobre</a></li>
+          <li><a class="hover:text-white" href="servicos.html">Serviços</a></li>
+          <li><a class="hover:text-white" href="galeria.html">Galeria</a></li>
+          <li><a class="hover:text-white" href="orcamento.html">Pedir orçamento</a></li>
+          <li><a class="hover:text-white" href="contactos.html">Contactos</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold">Contactos</h4>
+        <ul class="mt-4 space-y-2 text-sm text-white/70">
+          <li><span class="text-white/50">Telefone:</span> <a class="hover:text-white" href="tel:+244921645372">+244 921 645 372</a></li>
+          <li><span class="text-white/50">Telefone:</span> <a class="hover:text-white" href="tel:+244915507131">+244 915 507 131</a></li>
+          <li><span class="text-white/50">Instagram:</span> <a class="hover:text-white" href="https://instagram.com/naruma_cetering" target="_blank" rel="noreferrer">@naruma_cetering</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold">Chamada rápida</h4>
+        <p class="mt-4 text-sm text-white/60">Peça um orçamento com detalhes do evento e receba proposta personalizada.</p>
+        <a href="orcamento.html" class="mt-5 inline-flex w-full justify-center px-4 py-2 rounded-xl btn-gold text-sm font-semibold shine">
+          Pedir orçamento
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-12 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-white/45">
+      <div>© <span id="year"></span> Naruma Catering. Todos os direitos reservados.</div>
+      <div class="flex items-center gap-3">
+        <a class="hover:text-white/70" href="politica.html">Política de Privacidade</a>
+        <span class="text-white/20">•</span>
+        <a class="hover:text-white/70" href="termos.html">Termos</a>
+      </div>
+    </div>
+  </div>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</footer>
+
+</body>
+</html>

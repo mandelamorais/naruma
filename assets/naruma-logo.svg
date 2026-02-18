@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#C9A24B"/>
+      <stop offset="1" stop-color="#F5D98A"/>
+    </linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="420" height="140" rx="24" fill="#0B0B0E"/>
+  <g filter="url(#s)">
+    <path d="M70 92c46-62 124-76 202-52 26 8 52 22 78 42-70 42-157 54-280 10z" fill="url(#g)" opacity=".9"/>
+  </g>
+  <text x="48" y="64" font-family="ui-serif, Georgia, serif" font-size="30" fill="url(#g)" letter-spacing="3">NARUMA</text>
+  <text x="48" y="98" font-family="ui-sans-serif, system-ui" font-size="18" fill="#EDEDED" letter-spacing="6">CATERING</text>
+</svg>
